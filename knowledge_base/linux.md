@@ -1,0 +1,1 @@
+Linux Kernel Notes\nThe VFS layer abstracts filesystem operations across ext4, btrfs, and tmpfs.
