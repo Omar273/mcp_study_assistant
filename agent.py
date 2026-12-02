@@ -5,10 +5,14 @@ from pydantic_ai import Agent
 from pydantic_ai.mcp import MCPToolset
 from pydantic_ai.models.openai import OpenAIChatModel
 from pydantic_ai.providers.openai import OpenAIProvider
+import os 
+import re
+from dotenv import load_dotenv 
+load_dotenv()
 
 ollama_model = OpenAIChatModel(
-    model_name="qwen2.5:7b",
-    provider=OpenAIProvider(## base_url 
+    model_name=os.getenv("MODEL_NAME"),
+    provider=OpenAIProvider(OLLAMA_URL = os.getenv("OLLAMA_URL")
         , api_key="ollama"),
 )
 
